@@ -126,17 +126,6 @@ browser (it was only confirmed to be served). Expect to fix small things on firs
 - **429 rate limits** during large ingests: the embedder retries with backoff, but use `--limit` and run in batches.
 - **Changing `EMBED_DIM` later** means recreating the embedding tables, because the vector column size is fixed at creation.
 
-## Resume bullets, once you have real numbers
-
-> Built a conversational job-search agent (Gemini tool calling, FastAPI, Postgres + pgvector) with hybrid retrieval
-> (full-text + embeddings, rank fusion) over **[N]** postings; on **[Q]** hand-labelled queries, hybrid reached
-> nDCG@10 of **[X]** vs **[Y]** for full-text alone.
-
-> Designed the schema for jobs, embeddings, sessions and user interactions; the agent persists context and preferences
-> and personalises ranking from saves and dismissals. Dockerised and deployed on Render; **[N]** users, **[X]%** of rated replies helpful.
-
-Fill the brackets from `evals/results.md` and `/api/stats`. If hybrid does not beat the baselines, say what you found instead.
-
 ## Layout
 
 ```
