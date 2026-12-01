@@ -1,0 +1,26 @@
+# Local development with a throwaway pgvector Postgres (no Neon needed).
+#   docker compose up --build
+# then, in another terminal:  docker compose exec app python -m app.ingest --csv data/sample_jobs.csv
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_USER: jobs
+      POSTGRES_PASSWORD: jobs
+      POSTGRES_DB: jobsdb
+    ports: ["5432:5432"]
+    volumes: [pgdata:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U jobs -d jobsdb"]
+      interval: 3s
+      retries: 20
+  app:
+    build: .
+    env_file: [.env]
+    environment:
+      DATABASE_URL: postgresql://jobs:jobs@db:5432/jobsdb
+    ports: ["8000:8000"]
+    depends_on:
+      db: {condition: service_healthy}
+volumes:
+  pgdata:

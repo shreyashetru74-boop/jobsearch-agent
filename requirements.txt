@@ -1,0 +1,12 @@
+# Tested together on Python 3.12. Python 3.11+ recommended.
+fastapi>=0.115.0
+uvicorn[standard]==0.54.0
+psycopg[binary,pool]==3.3.9
+psycopg-pool==3.3.3
+pgvector==0.5.1
+numpy==2.5.4
+google-genai==3.6.1
+python-dotenv==1.2.4
+httpx==0.29.0
+pydantic==2.14.4
+pytest==9.2.0

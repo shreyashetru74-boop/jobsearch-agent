@@ -1,0 +1,134 @@
+[
+  {
+    "query": "I want to build chatbots that call tools and remember what users said",
+    "relevant": [
+      "sample-001",
+      "sample-002",
+      "sample-003",
+      "sample-004",
+      "sample-005",
+      "sample-006"
+    ]
+  },
+  {
+    "query": "work on assistants powered by large language models with structured json outputs",
+    "relevant": [
+      "sample-001",
+      "sample-002",
+      "sample-003",
+      "sample-004",
+      "sample-005",
+      "sample-006"
+    ]
+  },
+  {
+    "query": "help people find documents by meaning instead of exact words",
+    "relevant": [
+      "sample-007",
+      "sample-008",
+      "sample-009",
+      "sample-010",
+      "sample-011",
+      "sample-012"
+    ]
+  },
+  {
+    "query": "improve ranking and recommendations for users",
+    "relevant": [
+      "sample-007",
+      "sample-008",
+      "sample-009",
+      "sample-010",
+      "sample-011",
+      "sample-012"
+    ]
+  },
+  {
+    "query": "design database tables and write APIs in Python",
+    "relevant": [
+      "sample-013",
+      "sample-014",
+      "sample-015",
+      "sample-016",
+      "sample-017",
+      "sample-018"
+    ]
+  },
+  {
+    "query": "turn data into dashboards for management",
+    "relevant": [
+      "sample-019",
+      "sample-020",
+      "sample-021",
+      "sample-022",
+      "sample-023",
+      "sample-024"
+    ]
+  },
+  {
+    "query": "build accessible web interfaces with React",
+    "relevant": [
+      "sample-025",
+      "sample-026",
+      "sample-027",
+      "sample-028",
+      "sample-029",
+      "sample-030"
+    ]
+  },
+  {
+    "query": "automate deployments and run containers in the cloud",
+    "relevant": [
+      "sample-031",
+      "sample-032",
+      "sample-033",
+      "sample-034",
+      "sample-035",
+      "sample-036"
+    ]
+  },
+  {
+    "query": "develop apps for phones",
+    "relevant": [
+      "sample-037",
+      "sample-038",
+      "sample-039",
+      "sample-040",
+      "sample-041",
+      "sample-042"
+    ]
+  },
+  {
+    "query": "write automated tests to catch regressions",
+    "relevant": [
+      "sample-043",
+      "sample-044",
+      "sample-045",
+      "sample-046",
+      "sample-047",
+      "sample-048"
+    ]
+  },
+  {
+    "query": "build data pipelines that feed analytics",
+    "relevant": [
+      "sample-049",
+      "sample-050",
+      "sample-051",
+      "sample-052",
+      "sample-053",
+      "sample-054"
+    ]
+  },
+  {
+    "query": "decide what product features to build by talking to customers",
+    "relevant": [
+      "sample-055",
+      "sample-056",
+      "sample-057",
+      "sample-058",
+      "sample-059",
+      "sample-060"
+    ]
+  }
+]
